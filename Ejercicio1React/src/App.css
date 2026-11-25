@@ -1,0 +1,11 @@
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+}
+.boton{
+  background-color: red;
+}
+
+.puntos{
+  color: red;
+}
