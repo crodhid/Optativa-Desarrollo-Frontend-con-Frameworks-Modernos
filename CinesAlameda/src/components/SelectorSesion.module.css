@@ -1,0 +1,23 @@
+/* Estilos de SelectorSesion. La única clase, .selector, se aplica al contenedor principal. */
+
+.selector {
+  padding: 1.25rem;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  background-color: var(--superficie);
+}
+
+.selector h2 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+.selector select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-size: 1rem;
+}

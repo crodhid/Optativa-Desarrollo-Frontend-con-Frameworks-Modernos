@@ -1,0 +1,21 @@
+/* Estilos globales. Este fichero se entrega al alumnado y no debe modificarse. */
+
+:root {
+  --fondo: #14121a;
+  --superficie: #1f1c28;
+  --borde: #34303f;
+  --texto: #f2eff7;
+  --texto-suave: #a9a3b8;
+  --acento: #f5b942;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--texto);
+  background-color: var(--fondo);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}

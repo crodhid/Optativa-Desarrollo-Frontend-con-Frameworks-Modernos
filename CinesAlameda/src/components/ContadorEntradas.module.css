@@ -1,0 +1,42 @@
+/* Estilos de ContadorEntradas. La única clase, .contador, se aplica al contenedor principal. */
+
+.contador {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  background-color: var(--superficie);
+}
+
+.contador h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.contador button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--acento);
+  color: var(--fondo);
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contador button:disabled {
+  background-color: var(--borde);
+  color: var(--texto-suave);
+  cursor: not-allowed;
+}
+
+.contador span {
+  min-width: 2rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+}

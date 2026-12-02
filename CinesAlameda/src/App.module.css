@@ -1,0 +1,15 @@
+/* Estilos de App. La única clase, .app, se aplica al contenedor principal (<main>). */
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.app h1 {
+  margin: 0;
+  font-size: 2rem;
+}

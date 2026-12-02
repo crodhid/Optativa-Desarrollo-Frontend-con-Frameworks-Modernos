@@ -1,0 +1,25 @@
+/* Estilos de ResumenCompra. La única clase, .resumen, se aplica al contenedor principal. */
+
+.resumen {
+  padding: 1.25rem;
+  border: 2px solid var(--acento);
+  border-radius: 12px;
+  background-color: var(--superficie);
+}
+
+.resumen h2 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+.resumen p {
+  margin: 0.5rem 0;
+  color: var(--texto-suave);
+}
+
+.resumen strong {
+  display: block;
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  color: var(--acento);
+}
